@@ -343,7 +343,7 @@ section {
         background: #fff;
         color: #222;
         font-size: 14px;
-        line-height: 1.4;
+        line-height: 1.35;
     }
     a { color: inherit; }
 
@@ -370,7 +370,7 @@ section {
     .name { font-size: 24px; letter-spacing: 0; }
     .contact-print { margin: 4px 0 0; color: #222; font-size: 13px; }
 
-    section { margin: 16px 0 0; }
+    section { margin: 14px 0 0; }
     #about { margin-top: 12px; }
     #about p { margin: 0; }
 
