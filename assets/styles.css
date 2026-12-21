@@ -14,8 +14,6 @@
     --head: #e2e8f0;
     --accent: #fbbf24;
     --tag-bg: rgba(251, 191, 36, 0.1);
-    --card-hover: rgba(30, 41, 59, 0.5);
-    --card-edge: rgba(148, 163, 184, 0.1);
     --spot: rgba(29, 78, 216, 0.15);
     --gutter: 1rem;
     color-scheme: dark;
@@ -174,16 +172,6 @@ section {
     transition: opacity 0.15s ease;
 }
 .card:last-child { margin-bottom: 0; }
-/* Hover surface sits behind the content, wider than the card itself. */
-.card::before {
-    content: "";
-    position: absolute;
-    inset: -1rem;
-    z-index: 0;
-    border-radius: 0.375rem;
-    transition: background-color 0.15s ease, box-shadow 0.15s ease;
-}
-.card > * { position: relative; z-index: 1; }
 
 .card-date {
     margin: 0;
@@ -313,12 +301,7 @@ section {
         border: 0;
     }
 
-    /* Card highlight: hovering or focusing inside a list dims the other cards. */
-    .card:hover::before,
-    .card:focus-within::before {
-        background: var(--card-hover);
-        box-shadow: inset 0 1px 0 0 var(--card-edge);
-    }
+    /* Hovering or focusing inside a list dims the other cards. */
     .cards:hover .card,
     .cards:focus-within .card { opacity: 0.5; }
     .cards .card:hover,
@@ -327,8 +310,7 @@ section {
 
 @media (prefers-reduced-motion: reduce) {
     .nav-line,
-    .card,
-    .card::before { transition: none; }
+    .card { transition: none; }
 }
 
 /* Print / Save as PDF: a one-page Letter resume from the same HTML.
@@ -400,7 +382,6 @@ section {
     /* z-index on a grid item also paints it out of order, so reset both. */
     .card,
     .card > * { position: static; z-index: auto; }
-    .card::before { display: none; }
     .card-body { display: contents; }
     .card-body > * { grid-column: 1 / -1; }
     .card-body > .card-title { grid-column: 1; grid-row: 1; }
