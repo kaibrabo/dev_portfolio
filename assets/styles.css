@@ -357,7 +357,7 @@ section {
     .appstore-badge,
     .site-footer,
     .role,
-    #about,
+    #about .section-title,
     .card-date .sep,
     .card-loc { display: none !important; }
     .print-only { display: block; }
@@ -371,6 +371,8 @@ section {
     .contact-print { margin: 4px 0 0; color: #222; font-size: 13px; }
 
     section { margin: 16px 0 0; }
+    #about { margin-top: 12px; }
+    #about p { margin: 0; }
 
     .section-title {
         position: static;
