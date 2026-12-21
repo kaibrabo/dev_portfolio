@@ -338,12 +338,12 @@ section {
     /* Light color-scheme, or Chrome paints the page margins with the dark canvas. */
     :root { --text: #222; --head: #000; color-scheme: light; background: #fff; }
 
-    /* Sizes in px: 1px = 1/96in in print, so 13.3px is 10pt body text. */
+    /* Sizes in px: 1px = 1/96in in print, so 14px is 10.5pt body text. */
     body {
         background: #fff;
         color: #222;
-        font-size: 13.3px;
-        line-height: 1.3;
+        font-size: 14px;
+        line-height: 1.4;
     }
     a { color: inherit; }
 
@@ -355,18 +355,22 @@ section {
     .tags,
     .project-links,
     .appstore-badge,
-    .site-footer { display: none !important; }
+    .site-footer,
+    .role,
+    #about,
+    .card-date .sep,
+    .card-loc { display: none !important; }
     .print-only { display: block; }
 
     .layout { display: block; max-width: none; padding: 0; }
     main { padding: 0; }
 
-    .name { font-size: 28px; letter-spacing: 0.01em; }
-    .role { margin: 2px 0 0; font-size: 15px; font-weight: 600; }
-    .contact-print { margin: 3px 0 0; color: #444; }
+    /* Centered name over one contact line. */
+    .side { text-align: center; }
+    .name { font-size: 24px; letter-spacing: 0; }
+    .contact-print { margin: 4px 0 0; color: #222; font-size: 13px; }
 
-    section { margin: 13px 0 0; }
-    #about p { margin: 0; }
+    section { margin: 16px 0 0; }
 
     .section-title {
         position: static;
@@ -375,9 +379,10 @@ section {
         background: none;
         -webkit-backdrop-filter: none;
         backdrop-filter: none;
-        border-bottom: 1px solid #999;
-        font-size: 13.3px;
-        letter-spacing: 0.12em;
+        border: 0;
+        font-size: 15px;
+        letter-spacing: 0;
+        text-transform: none;
     }
 
     /* Grid, not absolute positioning: positioned boxes paint after normal
@@ -387,7 +392,7 @@ section {
         display: grid;
         grid-template-columns: 1fr auto;
         gap: 0 1rem;
-        margin: 0 0 8px;
+        margin: 0 0 10px;
         break-inside: avoid;
     }
     /* z-index on a grid item also paints it out of order, so reset both. */
@@ -403,7 +408,7 @@ section {
         grid-row: 1;
         padding: 0;
         color: #444;
-        font-size: 12.5px;
+        font-size: 14px;
         font-weight: 400;
         letter-spacing: 0;
         text-transform: none;
@@ -412,12 +417,12 @@ section {
     .card-date .sep,
     .card-loc { display: inline; font-weight: 400; }
 
-    .card-title { font-size: 14px; font-weight: 700; }
+    .card-title { font-size: 14px; font-weight: 600; }
     .card-role { font-style: italic; color: #333; }
     .origin { margin: 1px 0 0; color: #222; }
 
-    .points { margin: 2px 0 0; padding-left: 16px; font-size: 13.3px; }
-    .points li { margin: 0 0 1px; }
+    .points { margin: 3px 0 0; padding-left: 22px; font-size: 14px; }
+    .points li { margin: 0 0 2px; }
     .skills strong { color: #000; }
 
     .appstore { margin-left: 4px; font-weight: 400; }

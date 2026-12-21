@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="./assets/styles.css?v=9" rel="stylesheet">
+    <link href="./assets/styles.css?v=10" rel="stylesheet">
     <script src="./js/main.js" defer></script>
 </head>
 
@@ -37,12 +37,12 @@
                 <p class="role">Full-stack Software Engineer</p>
 
                 <!-- Print only: plain-text contact line, so the URLs survive on paper and in ATS text extraction. -->
-                <p class="contact-print print-only">kainoabrabo.com &middot; brabo.kainoa@gmail.com &middot; linkedin.com/in/kainoabrabo &middot; github.com/kaibrabo</p>
+                <p class="contact-print print-only">415-377-6516 | brabo.kainoa@gmail.com | linkedin.com/in/kainoabrabo | github.com/kaibrabo | kainoabrabo.com</p>
 
                 <nav class="nav" aria-label="Sections">
                     <ul>
                         <li><a href="#about"><span class="nav-line"></span><span>About</span></a></li>
-                        <li><a href="#experience"><span class="nav-line"></span><span>Experience</span></a></li>
+                        <li><a href="#experience"><span class="nav-line"></span><span>Work History</span></a></li>
                         <li><a href="#projects"><span class="nav-line"></span><span>Projects</span></a></li>
                     </ul>
                 </nav>
@@ -66,18 +66,36 @@
                         </a>
                     </li>
                 </ul>
-                <a class="resume-link" href="./Kainoa-Brabo-Resume.pdf?v=5">view CV <span aria-hidden="true">&#8599;</span></a>
+                <a class="resume-link" href="./Kainoa-Brabo-Resume.pdf?v=6">view CV <span aria-hidden="true">&#8599;</span></a>
             </div>
         </header>
 
         <main id="content">
             <section id="about" aria-labelledby="about-title">
                 <h2 class="section-title" id="about-title">About</h2>
-                <p>Full-stack software engineer at iBroadcast, working across the web app, the Electron desktop app for macOS, Windows and Linux, and TV apps on six platforms. I build tools for problems I run into myself, like Waimea, an alarm app that keeps my work schedule anchored to home while I travel. I care about clear, reliable software and sharing what I learn through mentorship.</p>
+                <p>Full-stack software engineer at iBroadcast, working across the web app, the desktop app for Mac, Windows and Linux, and TV apps on six platforms. I build tools for problems I run into myself, like Waimea, an alarm app that keeps my work schedule anchored to home while I travel. I care about clear, reliable software and sharing what I learn through mentorship.</p>
+            </section>
+
+            <section id="education" aria-labelledby="education-title">
+                <h2 class="section-title" id="education-title">Education</h2>
+                <ol class="cards">
+                    <li class="card">
+                        <p class="card-date">June 2023</p>
+                        <div class="card-body">
+                            <h3 class="card-title">B.S. in Computer Science, University of California, Santa Cruz</h3>
+                        </div>
+                    </li>
+                    <li class="card">
+                        <p class="card-date">June 2021</p>
+                        <div class="card-body">
+                            <h3 class="card-title">A.S. in Physical Science, College of Marin</h3>
+                        </div>
+                    </li>
+                </ol>
             </section>
 
             <section id="experience" aria-labelledby="experience-title">
-                <h2 class="section-title" id="experience-title">Experience</h2>
+                <h2 class="section-title" id="experience-title">Work History</h2>
                 <ol class="cards">
                     <li class="card">
                         <p class="card-date">July 2023 - Present<span class="sep"> | </span><span class="card-loc">Remote</span></p>
@@ -85,12 +103,13 @@
                             <h3 class="card-title"><a href="https://www.ibroadcast.com/">iBroadcast</a></h3>
                             <p class="card-role">Software Engineer, Full-stack Development</p>
                             <ul class="points">
-                                <li>Develop and maintain the web application, shipping features and improving UI performance, reliability, and user experience.</li>
-                                <li>Co-built iCatalog, a Node.js GraphQL service that aggregates music data across iBroadcast's music collection.</li>
-                                <li>Built the cross-platform Electron desktop app: CD uploading, folder syncing that automatically uploads new music, and full library download for offline listening.</li>
-                                <li>Made desktop uploads resilient and retry-able so large imports resume after the app goes offline, avoiding lost or duplicated tracks.</li>
-                                <li>Develop and maintain the TV apps across tvOS, Android TV, Fire OS, Roku OS, Tizen, and webOS.</li>
-                                <li>Implemented bulk-editing tools to make managing large music libraries faster.</li>
+                                <li>Built the desktop app for Mac, Windows and Linux, so listeners can upload CDs, keep a music folder synced, and download their whole library to listen offline.</li>
+                                <li>Made big uploads resume after a lost connection, so no tracks get lost or uploaded twice.</li>
+                                <li>Own the TV apps on six platforms and work on the web app, shipping features and fixes often.</li>
+                                <li>Added bulk-editing tools so people with large libraries can change many tracks at once.</li>
+                                <li>Helped build iCatalog, a service that brings together music details from across iBroadcast's collection.</li>
+                                <li>Read listener feedback and debug logs every day, weigh feature requests, and help people recover lost music.</li>
+                                <li>Take loosely defined problems from my manager, plan the approach, and ship it with a team of three.</li>
                             </ul>
                         </div>
                     </li>
@@ -100,9 +119,9 @@
                             <h3 class="card-title"><a href="https://www.zendesk.com/">Zendesk</a></h3>
                             <p class="card-role">Software Engineer Intern, IT CRM Business Applications</p>
                             <ul class="points">
-                                <li>Developed and maintained business applications used by 3,000+ users.</li>
-                                <li>Implemented a full software development process from planning to deployment.</li>
-                                <li>Collaborated with cross-functional teams in an agile environment to deliver new features and improvements.</li>
+                                <li>Built the company directory, taking it from planning to launch.</li>
+                                <li>Helped maintain internal business apps used by 3,000+ people.</li>
+                                <li>Worked with teams across the company to plan and ship new features.</li>
                             </ul>
                         </div>
                     </li>
@@ -117,37 +136,16 @@
                         <div class="card-body">
                             <h3 class="card-title"><a href="https://kainoabrabo.com/waimea/">Waimea</a> <a class="appstore" href="https://apps.apple.com/app/id6805688588"><svg class="appstore-badge" width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="33" height="33" rx="7" fill="#000" stroke="#a6a6a6"/><g transform="translate(6.5,6.5) scale(0.88)" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.032 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701z"/></g></svg><span class="appstore-label">App Store</span></a></h3>
                             <p class="card-role">Timezone-anchored alarm &amp; world-clock app</p>
-                            <p class="origin">I built a better way to manage my time, work, and routines across time zones. It runs my day, it's replaced my stock alarm app. I'm constantly improving for the user experience.</p>
                             <ul class="points">
-                                <li>Alarms pinned to a place ring at that location's local time, wherever you are.</li>
-                                <li>World clocks, Home Screen widgets, and an Apple Watch app with a live next-alarm countdown.</li>
-                                <li>Built with React Native and native integrations for alarms and widgets.</li>
+                                <li>Built an alarm app for my travel and remote work: alarms pinned to a place ring at that place's time.</li>
+                                <li>Added world clocks, Home Screen widgets, and an Apple Watch app that counts down to the next alarm.</li>
+                                <li>It runs my day and replaced my phone's built-in alarm, so I keep improving it from my own use.</li>
                             </ul>
                             <p class="project-links"><a href="https://kainoabrabo.com/waimea/guide/">Guide <span aria-hidden="true">&#8599;</span></a> <a href="https://kainoabrabo.com/waimea/changelog/">Changelog <span aria-hidden="true">&#8599;</span></a></p>
                             <ul class="tags" aria-label="Technologies">
                                 <li>TypeScript</li>
                                 <li>React Native</li>
                             </ul>
-                        </div>
-                    </li>
-                </ol>
-            </section>
-
-            <section id="education" aria-labelledby="education-title">
-                <h2 class="section-title" id="education-title">Education</h2>
-                <ol class="cards">
-                    <li class="card">
-                        <p class="card-date">September 2021 - June 2023</p>
-                        <div class="card-body">
-                            <h3 class="card-title">University of California, Santa Cruz</h3>
-                            <p class="card-role">B.S., Computer Science</p>
-                        </div>
-                    </li>
-                    <li class="card">
-                        <p class="card-date">August 2019 - June 2021</p>
-                        <div class="card-body">
-                            <h3 class="card-title">College of Marin, Kentfield</h3>
-                            <p class="card-role">A.S., Physical Science</p>
                         </div>
                     </li>
                 </ol>
