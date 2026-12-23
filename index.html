@@ -4,15 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kainoa Brabo | Full-stack Software Engineer</title>
-    <meta name="description" content="Kainoa Brabo, full-stack software engineer at iBroadcast building music apps for web, desktop, and TV.">
+    <title>BRABO | Web, cloud and networking</title>
+    <meta name="description" content="Web, cloud and networking work by Kainoa Brabo, a software engineer in the San Francisco Bay Area.">
     <meta name="theme-color" content="#0f172a">
     <link rel="canonical" href="https://kainoabrabo.com/">
 
     <!-- Open Graph / social preview -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Kainoa Brabo | Full-stack Software Engineer">
-    <meta property="og:description" content="Full-stack software engineer at iBroadcast building music apps for web, desktop, and TV.">
+    <meta property="og:title" content="BRABO | Web, cloud and networking">
+    <meta property="og:description" content="Web, cloud and networking work by Kainoa Brabo, a software engineer in the San Francisco Bay Area.">
     <meta property="og:url" content="https://kainoabrabo.com/">
     <meta name="twitter:card" content="summary">
 
@@ -22,8 +22,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="./assets/styles.css?v=13" rel="stylesheet">
-    <script src="./js/main.js" defer></script>
+    <link href="/assets/styles.css?v=14" rel="stylesheet">
+    <script src="/js/main.js" defer></script>
 </head>
 
 <body>
@@ -36,14 +36,20 @@
                 <h1 class="name"><a href="/">Kainoa Brabo</a></h1>
                 <p class="role">Full-stack Software Engineer</p>
 
-                <!-- Print only: plain-text contact line, so the URLs survive on paper and in ATS text extraction. -->
-                <p class="contact-print print-only">415-377-6516 | brabo.kainoa@gmail.com | linkedin.com/in/kainoabrabo | github.com/kaibrabo | kainoabrabo.com</p>
+                <nav class="tabs" aria-label="Pages">
+                    <ul>
+                        <li><a href="/" aria-current="page">Web &amp; IT</a></li>
+                        <li><a href="/resume/">Resume</a></li>
+                        <li><a href="/store/">Store</a></li>
+                        <li><a href="/book/">Book</a></li>
+                    </ul>
+                </nav>
 
                 <nav class="nav" aria-label="Sections">
                     <ul>
-                        <li><a href="#about"><span class="nav-line"></span><span>About</span></a></li>
-                        <li><a href="#experience"><span class="nav-line"></span><span>Work History</span></a></li>
-                        <li><a href="#projects"><span class="nav-line"></span><span>Projects</span></a></li>
+                        <li><a href="#work"><span class="nav-line"></span><span>About</span></a></li>
+                        <li><a href="#services"><span class="nav-line"></span><span>Services</span></a></li>
+                        <li><a href="#start"><span class="nav-line"></span><span>How it works</span></a></li>
                     </ul>
                 </nav>
             </div>
@@ -66,99 +72,42 @@
                         </a>
                     </li>
                 </ul>
-                <a class="resume-link" href="./Kainoa-Brabo-Resume.pdf?v=12">view CV <span aria-hidden="true">&#8599;</span></a>
             </div>
         </header>
 
         <main id="content">
-            <section id="about" aria-labelledby="about-title">
-                <h2 class="section-title" id="about-title">About</h2>
-                <p>I'm a full-stack software engineer who enjoys owning work from the initial plan to the release, staying close to the people who use it, and innovating to solve problems. For the last three years I've worked on a small team with strong engineering, so I'm comfortable taking a loosely defined problem and turning it into something that works. I care about clear, reliable software, versed in AI tooling, and enjoy sharing what I learn through mentorship.</p>
+            <section id="work" aria-labelledby="work-title">
+                <img class="wordmark" src="/assets/brabo-wordmark.png" width="838" height="214" alt="BRABO">
+                <h2 class="page-title" id="work-title">Web and IT work</h2>
+                <p>I build websites, set up cloud services and get networks running. You work with me directly, from the first call to the finished job.</p>
+                <p><a class="button" href="/book/">Book a time</a></p>
             </section>
 
-            <section id="education" aria-labelledby="education-title">
-                <h2 class="section-title" id="education-title">Education</h2>
-                <ol class="cards">
-                    <li class="card">
-                        <p class="card-date">June 2023</p>
-                        <div class="card-body">
-                            <h3 class="card-title">B.S. in Computer Science, University of California, Santa Cruz</h3>
-                        </div>
+            <section id="services" aria-labelledby="services-title">
+                <h2 class="section-title" id="services-title">Services</h2>
+                <ul class="cards">
+                    <li class="card service">
+                        <h3 class="card-title">Web</h3>
+                        <p>New websites and web apps, plus fixes and updates to the one you already have.</p>
                     </li>
-                    <li class="card">
-                        <p class="card-date">June 2021</p>
-                        <div class="card-body">
-                            <h3 class="card-title">A.S. in Physical Science, College of Marin</h3>
-                        </div>
+                    <li class="card service">
+                        <h3 class="card-title">Cloud</h3>
+                        <p>Hosting, domains, storage and backups, set up in accounts you own.</p>
                     </li>
-                </ol>
-            </section>
-
-            <section id="experience" aria-labelledby="experience-title">
-                <h2 class="section-title" id="experience-title">Work History</h2>
-                <ol class="cards">
-                    <li class="card">
-                        <p class="card-date">July 2023 - Present<span class="sep"> | </span><span class="card-loc">Remote</span></p>
-                        <div class="card-body">
-                            <h3 class="card-title"><a href="https://www.ibroadcast.com/">iBroadcast</a></h3>
-                            <p class="card-role">Software Engineer, Full-stack Development</p>
-                            <ul class="points">
-                                <li>Built the desktop app for Mac, Windows and Linux, so listeners can upload CDs, keep a music folder synced, and download their whole library to listen offline.</li>
-                                <li>Made big uploads resume after a lost connection, so no tracks get lost or uploaded twice.</li>
-                                <li>Own the TV apps on six platforms and work on the web app, shipping features and fixes often.</li>
-                                <li>Added bulk-editing tools so people with large libraries can change many tracks at once.</li>
-                                <li>Helped build iCatalog, a service that brings together music details from across iBroadcast's collection.</li>
-                                <li>Read listener feedback and debug logs every day, weigh feature requests, and help people recover lost music.</li>
-                                <li>Take loosely defined problems from my manager, plan the approach, and ship it with a small team.</li>
-                            </ul>
-                        </div>
+                    <li class="card service">
+                        <h3 class="card-title">Networking</h3>
+                        <p>Wi-Fi and wired networks: setup, and tracking down what is slow or dropping out.</p>
                     </li>
-                    <li class="card">
-                        <p class="card-date">June 2018 - November 2018<span class="sep"> | </span><span class="card-loc">San Francisco HQ</span></p>
-                        <div class="card-body">
-                            <h3 class="card-title"><a href="https://www.zendesk.com/">Zendesk</a></h3>
-                            <p class="card-role">Software Engineer Intern, IT CRM Business Applications</p>
-                            <ul class="points">
-                                <li>Built the company directory, taking it from planning to launch.</li>
-                                <li>Helped maintain internal business apps used by 3,000+ people.</li>
-                                <li>Worked with teams across the company to plan and ship new features.</li>
-                            </ul>
-                        </div>
-                    </li>
-                </ol>
-            </section>
-
-            <section id="projects" aria-labelledby="projects-title">
-                <h2 class="section-title" id="projects-title">Projects</h2>
-                <ol class="cards">
-                    <li class="card">
-                        <img class="thumb" src="./assets/waimea-mockup.webp" width="960" height="640" loading="lazy" alt="Waimea home screen on an iPhone, listing clocks for San Francisco, New York, Sydney, London and Bangkok">
-                        <div class="card-body">
-                            <h3 class="card-title"><a href="https://kainoabrabo.com/waimea/">Waimea</a> <a class="appstore" href="https://apps.apple.com/app/id6805688588"><svg class="appstore-badge" width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="33" height="33" rx="7" fill="#000" stroke="#a6a6a6"/><g transform="translate(6.5,6.5) scale(0.88)" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.032 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701z"/></g></svg><span class="appstore-label">App Store</span></a></h3>
-                            <p class="card-role">Timezone-anchored alarm &amp; world-clock app</p>
-                            <ul class="points">
-                                <li>Built an alarm app for my travel and remote work: alarms pinned to a place ring at that place's time.</li>
-                                <li>Added world clocks, Home Screen widgets, and an Apple Watch app that counts down to the next alarm.</li>
-                                <li>It runs my day and replaced my phone's built-in alarm, so I keep improving it from my own use.</li>
-                            </ul>
-                            <p class="project-links"><a href="https://kainoabrabo.com/waimea/guide/">Guide <span aria-hidden="true">&#8599;</span></a> <a href="https://kainoabrabo.com/waimea/changelog/">Changelog <span aria-hidden="true">&#8599;</span></a></p>
-                            <ul class="tags" aria-label="Technologies">
-                                <li>TypeScript</li>
-                                <li>React Native</li>
-                            </ul>
-                        </div>
-                    </li>
-                </ol>
-            </section>
-
-            <section id="skills" aria-labelledby="skills-title">
-                <h2 class="section-title" id="skills-title">Skills</h2>
-                <ul class="points skills">
-                    <li><strong>Languages:</strong> TypeScript, JavaScript, SQL, Python, C/C++</li>
-                    <li><strong>Frameworks &amp; Tools:</strong> React, React Native, Electron, Node.js, GraphQL, Jest, MySQL, DynamoDB, AWS (S3, Lambda, IAM, Secrets Manager), Flask, Serverless</li>
-                    <li><strong>Platforms:</strong> Web, desktop (macOS, Windows, Linux), iOS, watchOS, tvOS, Android TV, Fire OS, Roku OS, Tizen, webOS</li>
-                    <li><strong>Spoken:</strong> English (native), Spanish and Portuguese (conversational)</li>
                 </ul>
+            </section>
+
+            <section id="start" aria-labelledby="start-title">
+                <h2 class="section-title" id="start-title">How it works</h2>
+                <ol class="steps">
+                    <li>Tell me what you need or what is broken.</li>
+                    <li>I reply with questions, then a written scope and price.</li>
+                    <li>You approve it before any work starts.</li>
+                </ol>
             </section>
 
             <footer class="site-footer">

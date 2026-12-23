@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kainoabrabo.com/sitemap.xml
