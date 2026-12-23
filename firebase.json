@@ -1,0 +1,29 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/.*/**",
+      "**/node_modules/**",
+      "*.log",
+      "CLAUDE.md",
+      "CNAME",
+      "main.js",
+      "tailored/**"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "Cache-Control", "value": "max-age=600" },
+          { "key": "Access-Control-Allow-Origin", "value": "*" }
+        ]
+      }
+    ]
+  },
+  "emulators": {
+    "hosting": { "port": 5055 },
+    "ui": { "enabled": false }
+  }
+}

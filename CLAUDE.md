@@ -7,13 +7,15 @@ Four tabs, two readers. `/` (web and IT business), `/store/` and `/book/` are fo
 
 ## Stack
 Static HTML/CSS, a little vanilla JS. No package manager, no build, no tests, no linter.
-Served at kainoabrabo.com (`CNAME`) via GitHub Pages. GitHub Pages does not allow business or store sites, so the tabbed site must not be pushed until hosting has moved (Firebase Hosting planned): https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+Hosting: Firebase Hosting, project `portfolio-fd31e` (`firebase.json`, `.firebaserc`). GitHub Pages does not allow business or store sites (https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), so until the kainoabrabo.com DNS records point at Firebase, do not push the tabbed site to `main`: that still publishes to GitHub Pages.
 
 ## Commands
 - Preview locally: `python3 -m http.server 8000` from the repo root (also the `portfolio` entry in `.claude/launch.json`), then open http://localhost:8000/ (root-relative links like `/waimea/guide/` need the repo root as server root).
 - Re-export the resume PDF (with the server running), then check it is still one page. If the server is down, Chrome fails silently and leaves the old PDF in place, so confirm the file's modified time changed:
   `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer --virtual-time-budget=5000 --print-to-pdf=Kainoa-Brabo-Resume.pdf http://localhost:8000/resume/`
-- Deploy: push to `main`; GitHub Pages publishes it. There is no other step.
+- Preview deploy (temporary address, expires in 7 days): `firebase hosting:channel:deploy preview --expires 7d`
+- Live deploy: `firebase deploy --only hosting`. A push does not deploy. Firebase uploads the files on disk, committed or not, so deploy from a clean checkout.
+- `ignore` in `firebase.json` keeps private and repo-only files (`tailored/`, `CLAUDE.md`) off the site. The local emulator does not apply it, so check it on a preview deploy.
 
 ## Structure
 - Tab pages: `index.html` (Web & IT), `resume/`, `store/`, `book/`, plus `404.html`. There is no templating: the left column (name, `.tabs`, socials) is repeated in each file, so change it in all five. `aria-current="page"` marks the current tab. Paths are root-relative.
@@ -40,6 +42,7 @@ Served at kainoabrabo.com (`CNAME`) via GitHub Pages. GitHub Pages does not allo
 - All Waimea pages carry Open Graph tags using `https://kainoabrabo.com/waimea/og.png`; the landing, guide and changelog pages also set a canonical URL. Waqt pages have neither yet.
 
 ## Platform developer docs
+- Hosting: Firebase Hosting, https://firebase.google.com/docs/hosting
 - HTML/CSS/JS: MDN Web Docs, https://developer.mozilla.org/
 - Hosting, custom domain, HTTPS: GitHub Pages, https://docs.github.com/en/pages
 - App pages (`waimea/`, `waqt/`): App Store Review Guidelines, https://developer.apple.com/app-store/review/guidelines/ (privacy policy and support URL requirements)
