@@ -10,7 +10,8 @@
       "CLAUDE.md",
       "CNAME",
       "main.js",
-      "tailored/**"
+      "tailored/**",
+      "apps-script/**"
     ],
     "headers": [
       {
