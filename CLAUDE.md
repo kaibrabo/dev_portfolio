@@ -18,7 +18,7 @@ Hosting: Firebase Hosting, project `portfolio-fd31e` (`firebase.json`, `.firebas
 - `ignore` in `firebase.json` keeps private and repo-only files (`tailored/`, `CLAUDE.md`) off the site. The local emulator does not apply it, so check it on a preview deploy.
 
 ## Structure
-- Tab pages: `index.html` (Web & IT), `resume/`, `store/`, `book/`, plus `404.html`. There is no templating: the left column (name, `.tabs`, socials) is repeated in each file, so change it in all five. `aria-current="page"` marks the current tab. Paths are root-relative.
+- Tab pages: `index.html` (Web/IT), `book/` (Book time), `store/`, `resume/`, in that order, plus `404.html`. There is no templating: the left column (name, `.tabs`, socials) is repeated in each file, so change it in all five. `aria-current="page"` marks the current tab. Paths are root-relative.
 - New public pages also go in `sitemap.xml`.
 - `resume/index.html` is both the web resume and the PDF. One HTML source, two layouts in `assets/styles.css`:
   - Screen: dark two-column layout. Mobile-first base styles; wider layouts sit in `@media screen and (min-width: ...)` so they never apply in print.
