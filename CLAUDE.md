@@ -7,7 +7,7 @@ Four tabs, two readers. `/` (web and IT business), `/store/` and `/book/` are fo
 
 ## Stack
 Static HTML/CSS, a little vanilla JS. No package manager, no build, no tests, no linter.
-Hosting: Firebase Hosting, project `portfolio-fd31e` (`firebase.json`, `.firebaserc`). GitHub Pages does not allow business or store sites (https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), so until the kainoabrabo.com DNS records point at Firebase, do not push the tabbed site to `main`: that still publishes to GitHub Pages.
+Hosting: Firebase Hosting, project `portfolio-fd31e` (`firebase.json`, `.firebaserc`). GitHub Pages does not allow business or store sites (https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), so leave Pages off in the repo settings: with a publishing source set, any push to `main` would publish there again. DNS is managed in Squarespace.
 
 ## Commands
 - Preview locally: `python3 -m http.server 8000` from the repo root (also the `portfolio` entry in `.claude/launch.json`), then open http://localhost:8000/ (root-relative links like `/waimea/guide/` need the repo root as server root).
@@ -24,7 +24,7 @@ Hosting: Firebase Hosting, project `portfolio-fd31e` (`firebase.json`, `.firebas
   - Screen: dark two-column layout. Mobile-first base styles; wider layouts sit in `@media screen and (min-width: ...)` so they never apply in print.
   - Print: the `@media print` block plus `@page` turn the same HTML into a one-page Letter resume (10.5pt body, white, single column). Elements only for print use `.print-only` (the plain-text contact line).
 - Print gotchas: keep `color-scheme: light` in print (else Chrome paints dark page margins), and don't use absolute positioning or `z-index` on resume content in print. Positioned boxes paint out of DOM order, which scrambles the PDF's extracted text for ATS parsers. Cards use a grid with `.card-body { display: contents }` instead.
-- `Kainoa-Brabo-Resume.pdf` (linked as "view CV") is generated from the print layout with the command above. After any content change to `resume/index.html`, re-export it, or it goes stale. Then bump the `?v=N` on the "view CV" link there, since GitHub Pages lets browsers cache the PDF for 10 minutes.
+- `Kainoa-Brabo-Resume.pdf` (linked as "view CV") is generated from the print layout with the command above. After any content change to `resume/index.html`, re-export it, or it goes stale. Then bump the `?v=N` on the "view CV" link there, since browsers can cache the PDF for 10 minutes (`firebase.json`).
 - `book/`: the form (`js/book.js`) posts to a Google Apps Script web app, whose URL is the form's `action`. The script emails each request to Kai. Its source is `apps-script/booking.gs`, which is not uploaded to the site: after editing it, paste it into the project at script.google.com, then Deploy > Manage deployments > Edit > New version, which keeps the same URL. If the form's fields change, update `privacy/index.html` too.
 - `js/main.js`: screen-only extras (nav highlight via `IntersectionObserver`, cursor spotlight gated on `pointer: fine` and `prefers-reduced-motion: no-preference`). The page must work without it.
 - Stylesheet is cache-busted by query string (`styles.css?v=N`); bump N in all six pages when changing it.
@@ -46,5 +46,4 @@ Hosting: Firebase Hosting, project `portfolio-fd31e` (`firebase.json`, `.firebas
 - Hosting: Firebase Hosting, https://firebase.google.com/docs/hosting
 - Booking email: Google Apps Script web apps, https://developers.google.com/apps-script/guides/web
 - HTML/CSS/JS: MDN Web Docs, https://developer.mozilla.org/
-- Hosting, custom domain, HTTPS: GitHub Pages, https://docs.github.com/en/pages
 - App pages (`waimea/`, `waqt/`): App Store Review Guidelines, https://developer.apple.com/app-store/review/guidelines/ (privacy policy and support URL requirements)

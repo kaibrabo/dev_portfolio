@@ -1,2 +1,5 @@
 # Job-specific resumes: private, never committed or published.
 tailored/
+
+# Firebase deploy cache.
+.firebase/
