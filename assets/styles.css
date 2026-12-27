@@ -272,8 +272,7 @@ section {
 .prices dt { color: var(--head); font-weight: 600; }
 .prices dd { margin: 0; }
 .prices strong { color: var(--head); }
-.steps { margin: 0; padding-left: 1.25rem; }
-.steps li { margin: 0 0 0.5rem; }
+.book-link { margin: 2rem 0 0; }
 .button {
     display: inline-block;
     padding: 0.625rem 1.25rem;
