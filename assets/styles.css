@@ -141,6 +141,7 @@ a:hover { color: var(--accent); }
 .socials a { display: block; color: var(--text); }
 .socials a:hover { color: var(--head); }
 .socials svg { display: block; width: 24px; height: 24px; }
+.socials .privacy-link { font-size: 0.875rem; font-weight: 500; }
 
 .resume-link {
     display: inline-block;
